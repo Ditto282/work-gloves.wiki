@@ -1,0 +1,2 @@
+Hand injuries account for 65% of workplace accidents! SONICE’s [protective gloves](https://www.sonicesafety.com/safety-gloves/) are designed with advanced testing and innovation to ensure excellent grip in dry, wet, and oily environments. Their nitrile brushed gloves stand out, ideal for high-risk industries like machinery, construction, and mining. Safe, comfortable, and efficient — SONICE is setting a new standard in protective gloves and hand protection! 🔧🌍
+#ProtectiveGloves #SafetyGloves #WorkplaceSafety #SONICE #AntiSlipGloves #HandProtection #WorkerSafety
